@@ -17,3 +17,6 @@ It also emphasizes that cybersecurity involves continuous system monitoring, thr
 - Ability to summarize business continuity plan components
 - Identification of disaster recovery elements
 - Familiarity with key concepts and terminology across incident response, business continuity, and disaster recovery
+
+
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/9a95cb1c-1e64-47d3-91f0-eb7932fe86ef" />
